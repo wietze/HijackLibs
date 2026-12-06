@@ -30,8 +30,15 @@ VulnerableExecutables:
         LegalCopyright: 'SentinelOne, Inc.'
         OriginalFilename: 'SentinelAgentWorker.exe'
         ProductName: 'Sentinel Agent'
+  - Path: '%PROGRAMFILES%\SentinelOne\Sentinel Agent %VERSION%\SentinelMemoryScanner.exe'
+    Type: 'Sideloading'
+    SHA256:
+      - 128b58a2a2f1df66c474094aacb7e50189025fbf45d7cd8e0834e93a8fbed667
 Resources:
 - https://twitter.com/pe4Chscreeching/status/1955624714241810488
+- https://www.security.com/threat-intelligence/iran-seedworm-electronics
+- https://www.elastic.co/security-labs/threat-command/malicious-browser-extension-kremlin-banking-malware
+- https://www.sentinelone.com/labs/blinding-llm-agents-open-source-tool-aims-to-defeat-ai-assisted-reverse-engineering
 Acknowledgements:
   - Name: Amelia Casley
     Company: Huntress Labs
@@ -39,5 +46,7 @@ Acknowledgements:
   - Name: Tanner Filip
     Company: Huntress Labs
     Twitter: '@wbmmfq'
+  - Name: Liran Ravich
+    Company: Cribl
 ---
 
