@@ -6,6 +6,7 @@ Vendor: Vim
 ExpectedLocations:
   - '%PROGRAMFILES%\Vim'
   - '%PROGRAMFILES%\Vim\vim%VERSION%'
+  - '%LOCALAPPDATA%\Programs\Vim'
 ExpectedVersionInformation:
   - CompanyName: 'Vim Developers'
     FileDescription: 'Vi Improved - A Text Editor'
@@ -27,8 +28,12 @@ VulnerableExecutables:
       - '5c64583f0c163f1ae77678592ff167b9d9074c69b6832d3547117dc4f38ab3e1'
 Resources:
   - https://www.microsoft.com/en-us/security/blog/2026/09/28/needymantis-unpacking-a-post-compromise-malware-family-used-in-targeted-operations/
+  - https://www.pointwild.com/threat-intelligence/on-chain-and-out-of-reach-clickfix-campaign-delivers-windows-and-macos-malware-from-the-blockchain
+  - https://www.huntress.com/blog/gta-vi-malware
   - https://www.vim.org/
 Acknowledgements:
   - Name: Daniel Koifman
     Company: Cribl
     Twitter: '@koifsec'
+  - Name: Liran Ravich
+    Company: Cribl

@@ -1,0 +1,30 @@
+---
+Name: vim32.dll
+Author: Liran Ravich
+Created: 2026-12-23
+Vendor: Vim
+ExpectedLocations:
+  - '%PROGRAMFILES%\Vim'
+  - '%PROGRAMFILES%\Vim\vim%VERSION%'
+  - '%LOCALAPPDATA%\Programs\Vim'
+ExpectedVersionInformation:
+  - CompanyName: 'Vim Developers'
+    FileDescription: 'Vi Improved - A Text Editor'
+    InternalName: 'VIM'
+    OriginalFilename: 'vim32.dll'
+    ProductName: 'Vim'
+VulnerableExecutables:
+  - Path: '%PROGRAMFILES%\Vim\vim.exe'
+    Type: Sideloading
+    SHA256:
+      - 'f181e880d630a57a6a253abf0078d5a4e1bd94a735daadde84fdfdb2b4a3a7eb'
+  - Path: '%PROGRAMFILES%\Vim\gvim.exe'
+    Type: Sideloading
+    SHA256:
+      - 'eb7e73312f39abe3f61bfdc07bdf79b268e215934588694dcfae450cdef3e196'
+Resources:
+  - https://github.com/vim/vim-win32-installer/releases/tag/v9.2.1571
+  - https://www.vim.org/
+Acknowledgements:
+  - Name: Liran Ravich
+    Company: Cribl
