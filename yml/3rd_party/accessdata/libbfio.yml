@@ -1,0 +1,24 @@
+---
+Name: libbfio.dll
+Author: Swachchhanda Shrawan Poudel
+Created: 2026-12-23
+Vendor: AccessData
+ExpectedLocations:
+  - '%PROGRAMFILES%\AccessData\FTK Imager'
+VulnerableExecutables:
+  - Path: '%PROGRAMFILES%\AccessData\FTK Imager\FTK Imager.exe'
+    Type: Sideloading
+    SHA256:
+      - '072ab1436b9d22c775ab8733106a29240c34c98be68895595ad53b9068b6c017'
+  - Path: '%PROGRAMFILES%\AccessData\FTK Imager\adencrypt_gui.exe'
+    Type: Sideloading
+    SHA256:
+      - 'cd44d98f5051c60455d8e8583d66e306b79dafd1dc4af2dafd7328d98319df6e'
+Resources:
+  - https://malwaretech.com/2026/12/tunnelvx-when-malware-brings-its-own-programming-language.html
+  - https://expel.com/blog/vzloader-backdoor-fake-ftk-imager/
+  - https://www.virustotal.com/gui/file/60775173ea6b958229f6232cd4482893b4917a99584674fefae1b4237e7b431b/relations
+Acknowledgements:
+  - Name: Swachchhanda Shrawan Poudel
+    Company: Nextron Systems
+    Twitter: '@_swachchhanda_'
